@@ -1,3 +1,4 @@
+import math as m
 #task1
 tax_rate = 0.13
 
@@ -59,8 +60,6 @@ rub = convert_usd_to_rub(usd)
 print(f"{usd:.2f} USD = {rub:.2f} RUB")
 
 #task4
-import math as m
-
 def calculate_rectangle_area(width: float, height: float) -> float: 
     """Calculates area of rectangle.
 
@@ -114,8 +113,6 @@ withdrawal_amount = int(input("Enter withdrawal amount (multiple of 100): "))
 dispense_cash(withdrawal_amount)
 
 #task6
-import math as m
-
 def calculate_distance(x1: float, y1: float, x2: float, y2: float) -> float:
     """Calculates Euclidean distance between two points.
 
